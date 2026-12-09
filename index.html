@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Visão geral | FemmeFin Independente</title>
+  <link rel="stylesheet" href="css/tailwind.css">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body class="bg-canvas font-sans text-ink antialiased">
+  <a class="skip-link" href="#visao-geral">Ir para o conteúdo</a>
+  <div class="min-h-screen lg:grid lg:grid-cols-[15rem_minmax(0,1fr)] 2xl:grid-cols-[17rem_minmax(0,1fr)]">
+    <aside class="sidebar bg-navy px-4 py-5 text-white lg:px-5 lg:py-9">
+      <header class="mb-4 px-2 lg:mb-9">
+        <p class="text-2xl font-extrabold leading-none tracking-tight lg:text-3xl"><span class="text-gold">Femme</span>Fin</p>
+        <p class="mt-1 text-sm tracking-wide lg:text-base">Independente</p>
+      </header>
+      <nav aria-label="Navegação principal">
+        <ul class="grid grid-cols-2 gap-2 text-sm sm:grid-cols-4 lg:grid-cols-1 lg:text-base">
+          <li><a class="nav-item nav-current" href="#visao-geral" aria-current="page"><span aria-hidden="true">⊞</span> Visão geral</a></li>
+          <li class="hidden lg:block"><span class="nav-item nav-unavailable" aria-disabled="true"><span aria-hidden="true">▤</span> Orçamento</span></li>
+          <li class="hidden lg:block"><span class="nav-item nav-unavailable" aria-disabled="true"><span aria-hidden="true">⊕</span> Registrar</span></li>
+          <li><a class="nav-item" href="#movimentacoes"><span aria-hidden="true">☷</span> Transações</a></li>
+          <li><a class="nav-item" href="#categorias"><span aria-hidden="true">◇</span> Categorias</a></li>
+          <li class="hidden lg:block"><span class="nav-item nav-unavailable" aria-disabled="true"><span aria-hidden="true">◎</span> Metas</span></li>
+          <li><a class="nav-item" href="#relatorios"><span aria-hidden="true">▥</span> Relatórios</a></li>
+          <li class="hidden lg:block"><span class="nav-item nav-unavailable" aria-disabled="true"><span aria-hidden="true">⚙</span> Configurações</span></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <main class="mx-auto w-full max-w-[100rem] px-4 py-6 sm:px-7 lg:px-8 lg:py-8" id="visao-geral" tabindex="-1">
+      <header class="mb-6 flex flex-wrap items-start justify-between gap-4">
+        <div>
+          <h1 class="text-3xl font-extrabold tracking-tight sm:text-4xl">Olá, Júlia!</h1>
+          <p class="mt-1 text-sm text-muted sm:text-base">Aqui está o resumo da sua vida financeira.</p>
+        </div>
+        <div class="flex items-center gap-3">
+          <p class="rounded-lg border border-line bg-white px-3 py-2 text-sm font-semibold"><time datetime="2026-10">Outubro de 2026</time></p>
+          <span class="grid h-9 w-9 place-items-center rounded-full bg-[#f9e8bc] text-sm font-extrabold text-[#63400b]" aria-hidden="true">J</span>
+        </div>
+      </header>
+
+      <section class="mb-4 grid gap-4 sm:grid-cols-3" aria-label="Resumo financeiro de outubro">
+        <article class="balance rounded-2xl p-5">
+          <h2 class="text-sm font-bold sm:text-base">Saldo do período</h2>
+          <p class="mt-1 text-2xl font-extrabold tracking-tight xl:text-3xl">R$ 1.980,00</p>
+          <p class="mt-4 inline-flex rounded-full bg-white/75 px-3 py-1 text-xs font-bold text-leaf">↑ Positivo</p>
+        </article>
+        <article class="relative rounded-2xl bg-[#eaf6ef] p-5 text-leaf">
+          <h2 class="text-sm font-bold sm:text-base">Total de receitas</h2>
+          <p class="mt-1 text-2xl font-extrabold tracking-tight xl:text-3xl">R$ 7.300,00</p>
+          <p class="mt-4 text-xs leading-relaxed"><strong>↑ 12%</strong> em relação ao mês anterior</p>
+        </article>
+        <article class="relative rounded-2xl bg-[#fceff0] p-5 text-cherry">
+          <h2 class="text-sm font-bold sm:text-base">Total de despesas</h2>
+          <p class="mt-1 text-2xl font-extrabold tracking-tight xl:text-3xl">R$ 5.320,00</p>
+          <p class="mt-4 text-xs leading-relaxed"><strong>↑ 8%</strong> em relação ao mês anterior</p>
+        </article>
+      </section>
+
+      <div class="grid items-stretch gap-4 xl:grid-cols-2">
+        <section class="panel" id="relatorios" aria-labelledby="titulo-comparativo">
+          <header class="flex flex-wrap items-center justify-between gap-2">
+            <h2 class="section-title" id="titulo-comparativo">Receitas × despesas</h2>
+            <ul class="flex gap-3 text-xs font-semibold">
+              <li><span class="dot dot-income"></span> Receitas</li>
+              <li><span class="dot dot-expense"></span> Despesas</li>
+            </ul>
+          </header>
+          <figure class="mt-4">
+            <figcaption class="sr-only">Comparativo mensal de maio a outubro de 2026, em reais.</figcaption>
+            <div class="bar-chart">
+              <ul class="chart-axis text-xs text-muted" aria-hidden="true">
+                <li>8 mil</li><li>6 mil</li><li>4 mil</li><li>2 mil</li><li>0</li>
+              </ul>
+              <ol class="chart-series">
+                <li aria-label="Maio. Receitas: R$ 5.500,00. Despesas: R$ 3.600,00." class="month-may"><span class="bars" aria-hidden="true"></span><span aria-hidden="true">Mai</span></li>
+                <li aria-label="Junho. Receitas: R$ 5.800,00. Despesas: R$ 3.900,00." class="month-jun"><span class="bars" aria-hidden="true"></span><span aria-hidden="true">Jun</span></li>
+                <li aria-label="Julho. Receitas: R$ 5.600,00. Despesas: R$ 3.700,00." class="month-jul"><span class="bars" aria-hidden="true"></span><span aria-hidden="true">Jul</span></li>
+                <li aria-label="Agosto. Receitas: R$ 6.100,00. Despesas: R$ 4.400,00." class="month-aug"><span class="bars" aria-hidden="true"></span><span aria-hidden="true">Ago</span></li>
+                <li aria-label="Setembro. Receitas: R$ 6.520,00. Despesas: R$ 4.925,00." class="month-sep"><span class="bars" aria-hidden="true"></span><span aria-hidden="true">Set</span></li>
+                <li aria-label="Outubro. Receitas: R$ 7.300,00. Despesas: R$ 5.320,00." class="month-oct"><span class="bars" aria-hidden="true"></span><strong aria-hidden="true">Out</strong></li>
+              </ol>
+            </div>
+          </figure>
+        </section>
+
+        <section class="panel" id="categorias" aria-labelledby="titulo-despesas">
+          <h2 class="section-title" id="titulo-despesas">Despesas por categoria</h2>
+          <div class="mt-4 grid items-center justify-items-center gap-4 sm:grid-cols-[minmax(8rem,0.8fr)_minmax(0,1.2fr)]">
+            <div class="donut donut-expenses"><strong class="donut-total">R$ 5.320,00</strong></div>
+            <ul class="w-full space-y-2 text-xs sm:text-sm" aria-label="Divisão das despesas">
+              <li class="category-row"><span><i class="dot housing"></i> Moradia</span><span>R$ 1.800,00</span><span>34%</span></li>
+              <li class="category-row"><span><i class="dot food"></i> Alimentação</span><span>R$ 950,00</span><span>18%</span></li>
+              <li class="category-row"><span><i class="dot transport"></i> Transporte</span><span>R$ 720,00</span><span>13%</span></li>
+              <li class="category-row"><span><i class="dot health"></i> Saúde</span><span>R$ 530,00</span><span>10%</span></li>
+              <li class="category-row"><span><i class="dot beauty"></i> Beleza</span><span>R$ 460,00</span><span>9%</span></li>
+              <li class="category-row"><span><i class="dot other"></i> Outros</span><span>R$ 860,00</span><span>16%</span></li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="panel" aria-labelledby="titulo-receitas">
+          <h2 class="section-title" id="titulo-receitas">Receitas por categoria</h2>
+          <div class="mt-4 grid items-center justify-items-center gap-4 sm:grid-cols-[minmax(8rem,0.8fr)_minmax(0,1.2fr)]">
+            <div class="donut donut-revenue"><strong class="donut-total">R$ 7.300,00</strong></div>
+            <ul class="w-full space-y-2 text-xs sm:text-sm" aria-label="Divisão das receitas">
+              <li class="category-row"><span><i class="dot salary"></i> Salário</span><span>R$ 4.500,00</span><span>62%</span></li>
+              <li class="category-row"><span><i class="dot investments"></i> Investimentos</span><span>R$ 1.200,00</span><span>16%</span></li>
+              <li class="category-row"><span><i class="dot receipts"></i> Recebimentos</span><span>R$ 800,00</span><span>11%</span></li>
+              <li class="category-row"><span><i class="dot other-revenue"></i> Outros</span><span>R$ 800,00</span><span>11%</span></li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="panel" id="movimentacoes" aria-labelledby="titulo-movimentacoes">
+          <h2 class="section-title" id="titulo-movimentacoes">Últimas movimentações</h2>
+          <ul class="mt-2 divide-y divide-line">
+            <li class="transaction"><span class="transaction-name">Salário</span><time datetime="2026-10-10">10/10/2026</time><span class="chip bg-[#dff3e8] text-leaf">Receita</span><strong class="text-leaf">+ R$ 4.500,00</strong></li>
+            <li class="transaction"><span class="transaction-name">Supermercado</span><time datetime="2026-10-09">09/10/2026</time><span class="chip bg-[#fce4e5] text-cherry">Alimentação</span><strong class="text-cherry">− R$ 380,00</strong></li>
+            <li class="transaction"><span class="transaction-name">Uber</span><time datetime="2026-10-08">08/10/2026</time><span class="chip bg-[#e3eeff] text-[#244c81]">Transporte</span><strong class="text-cherry">− R$ 45,00</strong></li>
+            <li class="transaction"><span class="transaction-name">Academia</span><time datetime="2026-10-06">06/10/2026</time><span class="chip bg-[#efe5fb] text-[#553080]">Saúde</span><strong class="text-cherry">− R$ 90,00</strong></li>
+            <li class="transaction"><span class="transaction-name">Rendimento CDB</span><time datetime="2026-10-05">05/10/2026</time><span class="chip bg-[#dff3e8] text-leaf">Investimentos</span><strong class="text-leaf">+ R$ 150,00</strong></li>
+          </ul>
+        </section>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
